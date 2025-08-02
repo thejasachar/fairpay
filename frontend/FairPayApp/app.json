@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "FairPay",
+    "slug": "fairpay",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/fairpay.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/fairpay.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/fairpay.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/fairpay.png"
+    }
+  }
+}
